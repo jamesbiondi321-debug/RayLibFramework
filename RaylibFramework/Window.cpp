@@ -8,7 +8,7 @@ Window::Window(const shared_ptr<Config>& config)
 {
 	m_width = config->Get<int>("Window.Width");
 	m_height = config->Get<int>("Window.Height");
-	m_title = config->Get<string>("Window.Title");
+	m_title = config->Get<string>("Application.Title");
 	m_clrColor = config->Get<Color>("Window.ClrColor");
 }
 

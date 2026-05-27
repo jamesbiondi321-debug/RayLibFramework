@@ -15,7 +15,7 @@ Config::Config(string name)
 void Config::Load()
 {
 	// construct the config file path
-	path cfgPath = "\\Config\\";
+	path cfgPath = ".\\Config\\";
 	cfgPath.append(m_name + ".json");
 
 	// Validate that the config file exists
@@ -39,4 +39,5 @@ void Config::Load()
 
 	//close the file and parse the json
 	file.close();
+	m_json = Json::parse(cfgContents);
 }
